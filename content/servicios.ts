@@ -79,13 +79,16 @@ export const PROCESO_ETIQUETADO: Paso[] = [
   { titulo: "Entrega", texto: "Rollos listos para anaquel y aduana." },
 ];
 
-/** Proceso de certificación (sitio actual). */
+/**
+ * Proceso de certificación. Pasos indicados por GS (nov 2026).
+ * PENDIENTE_GS: los textos de apoyo los redactó GROW; GS valida.
+ */
 export const PROCESO_CERTIFICACION: Paso[] = [
   { titulo: "Diagnóstico", texto: "Identificamos qué NOMs aplican. Gratuito, en 48h." },
-  { titulo: "Certificación", texto: "Tramitamos tu certificado ante el organismo correspondiente." },
-  { titulo: "Diseño", texto: "Creamos tu etiqueta, manual y garantía conforme a norma." },
-  { titulo: "Impresión", texto: "Producimos tus etiquetas con control de calidad propio." },
-  { titulo: "Entrega", texto: "Producto listo para anaquel, producción o despacho aduanal." },
+  { titulo: "Alta de empresa y entrega de muestras", texto: "Registramos a tu empresa ante el organismo de certificación y entregas las muestras." },
+  { titulo: "Pruebas de laboratorio", texto: "El laboratorio prueba tus muestras conforme a la norma." },
+  { titulo: "Entrega de certificado", texto: "Recibes el certificado de tu producto." },
+  { titulo: "Seguimiento", texto: "Cuidamos la vigencia: renovaciones, modificaciones y ampliaciones." },
 ];
 
 /** Catálogo p. 5. */

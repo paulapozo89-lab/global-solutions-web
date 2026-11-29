@@ -138,6 +138,12 @@ export default function Inicio() {
           ) : (
             <p className="mt-8 text-gs-mist">Si no sabes qué norma aplica a tu producto, el diagnóstico gratuito te lo resuelve.</p>
           )}
+          <p className="mt-10 max-w-3xl text-gs-mist">
+            También certificamos en telecomunicaciones, instrumentos de medición, metal mecánica y CONAGUA.{" "}
+            <Link href="/certificacion-nom#sectores" className="font-semibold text-gs-copper-lt underline-offset-4 hover:text-white hover:underline">
+              Ver sectores de certificación
+            </Link>
+          </p>
         </div>
       </section>
 

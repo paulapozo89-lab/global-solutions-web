@@ -25,7 +25,7 @@ export const recubrimientos: Sector = {
       ["Advertencia", "Tóxico · Mantener fuera del alcance de niños"],
       ["Lote", "2026-04"],
     ],
-    pie: "Cumple con NOM-003-SSA1 · Importado por Fabricante Ejemplo, S.A. de C.V.",
+    pie: "Cumple con NOM-003-SSA1 · Fabricado por Recubrimientos Ejemplo, S.A. de C.V.",
   },
   impresionRecomendada: {
     material: "Poliéster anti-solvente",

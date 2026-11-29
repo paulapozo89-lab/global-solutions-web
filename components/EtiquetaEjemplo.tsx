@@ -1,4 +1,5 @@
 import type { Sector } from "@/content/tipos";
+import { ContrasenaNom } from "./ContrasenaNom";
 
 /** Etiqueta de ejemplo en HTML/CSS, nunca como imagen. */
 export function EtiquetaEjemplo({ sector }: { sector: Sector }) {
@@ -15,9 +16,7 @@ export function EtiquetaEjemplo({ sector }: { sector: Sector }) {
       >
         <div className="flex items-start justify-between gap-4 border-b border-gs-gray-200 pb-3">
           <p className="font-display text-base font-bold uppercase tracking-wide">{e.titulo}</p>
-          {!amarilla && (
-            <span className="font-display text-xl font-bold leading-none tracking-[0.1em] border-b-2 border-t-2 border-gs-ink px-0.5">NOM</span>
-          )}
+          {!amarilla && <ContrasenaNom className="h-8 w-auto shrink-0" />}
         </div>
         <dl className="mt-3 space-y-1.5 text-sm">
           {e.filas.map(([k, v]) => (

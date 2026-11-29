@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { SECTORES_VISIBLES } from "@/content/sectores";
+import { ContrasenaNom } from "./ContrasenaNom";
 
 /**
  * Etiqueta de ejemplo que va rotando por los sectores del catálogo.
@@ -43,7 +44,7 @@ export function EtiquetaAnimada() {
             </p>
             <p className="mt-1 font-display text-lg font-bold uppercase tracking-wide">{e.titulo}</p>
           </div>
-          <span className="font-display text-2xl font-bold leading-none tracking-[0.1em] border-b-2 border-t-2 border-gs-ink px-0.5">NOM</span>
+          <ContrasenaNom className="mt-0.5 h-9 w-auto shrink-0" />
         </div>
         <dl className="mt-3 space-y-1.5 text-sm">
           {e.filas.map(([k, v]) => (

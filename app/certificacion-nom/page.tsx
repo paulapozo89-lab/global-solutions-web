@@ -8,6 +8,9 @@ import { FaqLista } from "@/components/Faq";
 import { Boton } from "@/components/Boton";
 import { PORQUE, PROCESO_CERTIFICACION, SERVICIOS } from "@/content/servicios";
 import { FAQ_GENERAL } from "@/content/faq";
+import { SECTORES_CERTIFICACION } from "@/content/certificacion-sectores";
+import Link from "next/link";
+import { Sello } from "@/components/Sello";
 import { JsonLd, schemaServicio } from "@/lib/schema";
 
 const servicio = SERVICIOS[0];
@@ -92,6 +95,45 @@ export default function CertificacionNom() {
               </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section id="sectores" className="relative scroll-mt-24 overflow-hidden bg-gs-bg gs-section">
+        <Sello />
+        <div className="gs-container relative">
+          <p className="gs-eyebrow text-gs-copper-lt">Sectores de certificación</p>
+          <h2 className="mt-3 max-w-3xl text-3xl md:text-4xl">Las normas que certificamos, por sector</h2>
+          <p className="mt-4 max-w-2xl text-gs-mist">
+            Si tu norma no aparece aquí, el diagnóstico gratuito te dice cuál aplica a tu producto.
+          </p>
+          <ul className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            {SECTORES_CERTIFICACION.map((s) => (
+              <li key={s.nombre} className="flex flex-col rounded-gs-lg border border-white/10 bg-gs-navy-2 p-6">
+                <h3 className="font-display text-2xl font-bold uppercase text-white">{s.nombre}</h3>
+                {s.normas.length > 0 && (
+                  <ul className="mt-4 flex flex-wrap gap-2">
+                    {s.normas.map((n) => (
+                      <li
+                        key={n}
+                        className="rounded-full border border-gs-mist/30 px-3 py-1 font-display text-sm font-semibold tracking-wide text-gs-mist"
+                      >
+                        {n}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+                {s.nota && <p className="mt-4 text-[0.9375rem] text-gs-mist">{s.nota}</p>}
+                {s.href && (
+                  <Link
+                    href={s.href}
+                    className="mt-auto pt-5 font-display text-base font-bold uppercase tracking-wide text-gs-copper-lt hover:text-white"
+                  >
+                    Ver etiquetado del sector
+                  </Link>
+                )}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
